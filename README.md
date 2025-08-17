@@ -1,1 +1,1 @@
-Exercício para treinar Java em Estrutura de Dados
+Lista de exercícios para treinar Java.
